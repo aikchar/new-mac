@@ -1,0 +1,61 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 2000
+    }
+  },
+  "base_keymap": "Zed",
+  "buffer_font_family": "Source Code Pro",
+  "buffer_font_size": 17,
+  "cli_default_open_behavior": "existing_window",
+  "disable_ai": true,
+  "git": {
+    "inline_blame": {
+      "location": "status_bar"
+    }
+  },
+  "icon_theme": {
+    "dark": "Zed (Default)",
+    "light": "Zed (Default)",
+    "mode": "system",
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "project_panel": {
+    "bold_folder_labels": false,
+    "dock": "left",
+    "folder_indicator": "chevron",
+    "git_status_indicator": true,
+    "scrollbar": {
+      "show": "auto"
+    },
+  },
+  "show_whitespaces": "all",
+  "telemetry": {
+    "anthropic_retention": false,
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "terminal": {
+    "copy_on_select": true,
+    "font_family": "Source Code Pro",
+    "font_size": 16,
+  },
+  "theme": {
+    "dark": "Ayu Dark",
+    "light": "Ayu Light",
+    "mode": "system",
+  },
+  "ui_font_family": ".ZedSans",
+  "ui_font_size": 16,
+  "ui_font_weight": 400,
+}
