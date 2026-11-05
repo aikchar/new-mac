@@ -21,14 +21,24 @@ install-packages:
 	brew install gawk
 	brew install git
 	brew install go
+	brew install gpg
 	brew install jq
 	brew install linode-cli
+	brew install npm
 	brew install opentofu
 	brew install python3
+	brew install rustup
 	brew install tree
 	brew install uv
 	brew install --cask visual-studio-code
 	brew install xz
+	brew install --cask zed
+
+	brew install hugo
+	brew tap dart-lang/dart
+	brew trust --formula dart-lang/dart/dart
+	brew trust --formula dart-lang/dart/dart-beta
+	brew install sass/sass/sass
 
 # 	brew install ansible
 # 	brew install awscli
