@@ -28,6 +28,7 @@ install-packages:
 	brew install opentofu
 	brew install python3
 	brew install rustup
+	brew install swiftly
 	brew install tree
 	brew install uv
 	brew install --cask visual-studio-code
